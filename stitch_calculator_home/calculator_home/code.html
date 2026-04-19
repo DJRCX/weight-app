@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html class="light" lang="bn"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ডিজিটাল এগ্রোনোমিস্ট - প্রাণীর ওজন ক্যালকুলেটর</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&amp;family=Manrope:wght@400;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed": "#052100",
+              "surface-container-highest": "#e3e2e0",
+              "primary-container": "#2d4f1e",
+              "on-primary-fixed-variant": "#2d4f1e",
+              "on-primary": "#ffffff",
+              "on-primary-container": "#98c083",
+              "tertiary-fixed": "#c6eeb1",
+              "inverse-primary": "#a9d293",
+              "inverse-surface": "#2f3130",
+              "on-tertiary-fixed-variant": "#2e4f21",
+              "surface-dim": "#dadad8",
+              "secondary-fixed-dim": "#e7beae",
+              "on-secondary-container": "#7a594d",
+              "surface-bright": "#faf9f7",
+              "surface-tint": "#446733",
+              "on-secondary": "#ffffff",
+              "background": "#faf9f7",
+              "outline-variant": "#c3c8bb",
+              "outline": "#73796d",
+              "primary-fixed-dim": "#a9d293",
+              "primary-fixed": "#c5efad",
+              "on-error-container": "#93000a",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#abd196",
+              "secondary-fixed": "#ffdbce",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-container": "#9ac087",
+              "on-primary-fixed": "#062100",
+              "secondary": "#77574b",
+              "surface": "#faf9f7",
+              "on-surface-variant": "#43493e",
+              "inverse-on-surface": "#f1f1ef",
+              "surface-container-high": "#e9e8e6",
+              "surface-variant": "#e3e2e0",
+              "on-secondary-fixed": "#2c160c",
+              "on-background": "#1a1c1b",
+              "primary": "#173809",
+              "secondary-container": "#ffd4c4",
+              "tertiary": "#18380d",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#5d4034",
+              "surface-container": "#efeeec",
+              "tertiary-container": "#2e4f21",
+              "on-error": "#ffffff",
+              "on-surface": "#1a1c1b",
+              "error-container": "#ffdad6",
+              "surface-container-low": "#f4f3f1"
+            },
+            fontFamily: {
+              "headline": ["Hind Siliguri", "Manrope"],
+              "body": ["Hind Siliguri", "Public Sans"],
+              "label": ["Hind Siliguri", "Public Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Hind Siliguri', sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3 {
+        font-family: 'Hind Siliguri', sans-serif;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 z-50 w-full bg-[#faf9f7]/80 dark:bg-stone-900/80 backdrop-blur-xl shadow-[0_8px_32px_rgba(26,28,27,0.06)] flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#173809] dark:text-[#c5efad] hover:bg-[#e9e8e6] dark:hover:bg-stone-700 transition-colors active:scale-95 transition-transform p-2 rounded-full">menu</button>
+<h1 class="text-[#173809] dark:text-[#c5efad] font-bold tracking-tight text-lg uppercase">ডিজিটাল এগ্রোনোমিস্ট</h1>
+</div>
+<button class="material-symbols-outlined text-[#173809] dark:text-[#c5efad] hover:bg-[#e9e8e6] dark:hover:bg-stone-700 transition-colors active:scale-95 transition-transform p-2 rounded-full">account_circle</button>
+</header>
+<main class="flex-grow pt-24 pb-32 px-6 max-w-2xl mx-auto w-full">
+<!-- Hero Section -->
+<section class="mb-10 text-center">
+<h2 class="text-3xl font-extrabold text-primary mb-2 tracking-tight">সঠিক ওজন নির্ধারক</h2>
+<p class="text-on-surface-variant text-sm tracking-wide uppercase font-medium">তথ্যের মাধ্যমে কৃষির উন্নয়ন</p>
+</section>
+<!-- Animal Selection Grid -->
+<section class="mb-10">
+<label class="block text-[0.85rem] font-medium uppercase tracking-[0.05em] text-on-surface-variant mb-4">গবাদি পশুর ধরণ নির্বাচন করুন</label>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<!-- Cow -->
+<button class="group flex flex-col items-center justify-center p-6 rounded-xl bg-surface-container-lowest border border-outline-variant/20 hover:bg-primary-container hover:text-on-primary transition-all duration-300 shadow-sm">
+<span class="material-symbols-outlined text-3xl mb-2 group-hover:scale-110 transition-transform">pets</span>
+<span class="font-bold text-sm">গরু</span>
+</button>
+<!-- Buffalo -->
+<button class="group flex flex-col items-center justify-center p-6 rounded-xl bg-surface-container-low border border-outline-variant/20 hover:bg-primary-container hover:text-on-primary transition-all duration-300 shadow-sm">
+<span class="material-symbols-outlined text-3xl mb-2 group-hover:scale-110 transition-transform">water_drop</span>
+<span class="font-bold text-sm">মহিষ</span>
+</button>
+<!-- Goat -->
+<button class="group flex flex-col items-center justify-center p-6 rounded-xl bg-surface-container-low border border-outline-variant/20 hover:bg-primary-container hover:text-on-primary transition-all duration-300 shadow-sm">
+<span class="material-symbols-outlined text-3xl mb-2 group-hover:scale-110 transition-transform">grass</span>
+<span class="font-bold text-sm">ছাগল</span>
+</button>
+<!-- Sheep -->
+<button class="group flex flex-col items-center justify-center p-6 rounded-xl bg-surface-container-low border border-outline-variant/20 hover:bg-primary-container hover:text-on-primary transition-all duration-300 shadow-sm">
+<span class="material-symbols-outlined text-3xl mb-2 group-hover:scale-110 transition-transform">cloud</span>
+<span class="font-bold text-sm">ভেড়া</span>
+</button>
+</div>
+</section>
+<!-- Measurement Inputs -->
+<section class="space-y-8 bg-surface-container-low p-8 rounded-[2rem] shadow-sm">
+<div class="space-y-2">
+<label class="block text-[0.85rem] font-bold uppercase tracking-[0.05em] text-on-surface-variant">দৈর্ঘ্য (ইঞ্চি)</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-none rounded-xl p-4 text-lg font-bold focus:ring-2 focus:ring-primary/20 transition-all placeholder:text-surface-variant" placeholder="০.০০" type="number"/>
+<span class="absolute right-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-outline">straighten</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="block text-[0.85rem] font-bold uppercase tracking-[0.05em] text-on-surface-variant">বুকের বেড় (ইঞ্চি)</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-none rounded-xl p-4 text-lg font-bold focus:ring-2 focus:ring-primary/20 transition-all placeholder:text-surface-variant" placeholder="০.০০" type="number"/>
+<span class="absolute right-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-outline">architecture</span>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full py-5 rounded-full bg-gradient-to-br from-primary to-primary-container text-on-primary font-extrabold text-lg flex items-center justify-center gap-3 shadow-lg active:scale-95 transition-all">
+<span>ওজন হিসাব করুন</span>
+<span class="material-symbols-outlined">analytics</span>
+</button>
+</section>
+<!-- Result Card Area -->
+<section class="mt-8 flex flex-col items-center">
+<div class="w-full bg-surface-container-high rounded-[2rem] p-10 text-center relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-fixed/20 rounded-full blur-3xl -mr-16 -mt-16"></div>
+<div class="absolute bottom-0 left-0 w-32 h-32 bg-secondary-fixed/20 rounded-full blur-3xl -ml-16 -mb-16"></div>
+<h3 class="text-[0.85rem] font-bold uppercase tracking-[0.1em] text-on-surface-variant mb-4">আনুমানিক ওজন</h3>
+<div class="flex flex-col items-center">
+<div class="text-5xl font-extrabold text-primary flex items-baseline gap-2">
+<span>--</span>
+<span class="text-xl font-bold text-on-surface-variant">কেজি</span>
+</div>
+</div>
+<p class="mt-6 text-sm text-outline font-medium flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">info</span>
+                    এই পরিমাপটি একটি আনুমানিক ওজন মাত্র।
+                </p>
+</div>
+</section>
+<!-- Contextual Image/Visual -->
+<section class="mt-12 opacity-80 grayscale hover:grayscale-0 transition-all duration-700">
+<div class="h-48 w-full rounded-[2rem] overflow-hidden">
+<img alt="Sustainable farming" class="w-full h-full object-cover" data-alt="Modern high-angle shot of cattle grazing in a lush green sustainable pasture at sunrise with atmospheric morning fog" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBazn2MOGaH2qfSgOSlITVGiw1MM41MSLfEUpY3OKH9X9byEXbpgE4eyViJAbGsS_c1zX6Gz57QQqBK0Y9JV4o_jzkfpHp11HNvowSuAkPe7i7NzuycioZaF-suggZ9e4-TBsKSY8ZQZEJJhW8-1QMYiJNbuUHdwtEh9ckNxrxo7-20Hd8l5qtUYrDk9maih_7k30gQLtYTWY2rxt0GwlQbD8T9abrJZ1KNCQnzvZJBweEUh4hihNvq2Um3zjXgNiQwH8Ue1KeNzZE"/>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-[#faf9f7]/80 dark:bg-stone-900/80 backdrop-blur-xl shadow-[0_-8px_32px_rgba(26,28,27,0.06)] flex justify-around items-center px-4 pb-6 pt-3 rounded-t-[2rem]">
+<!-- Calculator (Active) -->
+<a class="flex flex-col items-center justify-center bg-[#c5efad] dark:bg-[#2d4f1e] text-[#173809] dark:text-[#c5efad] rounded-full px-6 py-2 active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calculate</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">ক্যালকুলেটর</span>
+</a>
+<!-- Saved (Inactive) -->
+<a class="flex flex-col items-center justify-center text-[#444746] dark:text-stone-400 px-6 py-2 hover:text-[#173809] dark:hover:text-[#c5efad] active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">সংরক্ষিত</span>
+</a>
+<!-- Info (Inactive) -->
+<a class="flex flex-col items-center justify-center text-[#444746] dark:text-stone-400 px-6 py-2 hover:text-[#173809] dark:hover:text-[#c5efad] active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined">info</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">তথ্য</span>
+</a>
+</nav>
+</body></html>

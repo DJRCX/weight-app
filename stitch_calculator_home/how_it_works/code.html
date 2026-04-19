@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html lang="bn"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ডিজিটাল এগ্রোনমিস্ট - তথ্য ও নির্দেশিকা</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Public_Sans:wght@300;400;500;600;700&amp;family=Hind+Siliguri:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed": "#052100",
+              "surface-container-highest": "#e3e2e0",
+              "primary-container": "#2d4f1e",
+              "on-primary-fixed-variant": "#2d4f1e",
+              "on-primary": "#ffffff",
+              "on-primary-container": "#98c083",
+              "tertiary-fixed": "#c6eeb1",
+              "inverse-primary": "#a9d293",
+              "inverse-surface": "#2f3130",
+              "on-tertiary-fixed-variant": "#2e4f21",
+              "surface-dim": "#dadad8",
+              "secondary-fixed-dim": "#e7beae",
+              "on-secondary-container": "#7a594d",
+              "surface-bright": "#faf9f7",
+              "surface-tint": "#446733",
+              "on-secondary": "#ffffff",
+              "background": "#faf9f7",
+              "outline-variant": "#c3c8bb",
+              "outline": "#73796d",
+              "primary-fixed-dim": "#a9d293",
+              "primary-fixed": "#c5efad",
+              "on-error-container": "#93000a",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#abd196",
+              "secondary-fixed": "#ffdbce",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-container": "#9ac087",
+              "on-primary-fixed": "#062100",
+              "secondary": "#77574b",
+              "surface": "#faf9f7",
+              "on-surface-variant": "#43493e",
+              "inverse-on-surface": "#f1f1ef",
+              "surface-container-high": "#e9e8e6",
+              "surface-variant": "#e3e2e0",
+              "on-secondary-fixed": "#2c160c",
+              "on-background": "#1a1c1b",
+              "primary": "#173809",
+              "secondary-container": "#ffd4c4",
+              "tertiary": "#18380d",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#5d4034",
+              "surface-container": "#efeeec",
+              "tertiary-container": "#2e4f21",
+              "on-error": "#ffffff",
+              "on-surface": "#1a1c1b",
+              "error-container": "#ffdad6",
+              "surface-container-low": "#f4f3f1"
+            },
+            fontFamily: {
+              "headline": ["Hind Siliguri", "Manrope"],
+              "body": ["Hind Siliguri", "Public Sans"],
+              "label": ["Hind Siliguri", "Public Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-nav {
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 bg-[#faf9f7]/80 dark:bg-stone-900/80 backdrop-blur-xl shadow-[0_8px_32px_rgba(26,28,27,0.06)] flex items-center justify-between w-full px-6 py-4">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform p-2 rounded-full hover:bg-[#e9e8e6] dark:hover:bg-stone-700 transition-colors">
+<span class="material-symbols-outlined text-[#173809] dark:text-[#c5efad]">menu</span>
+</button>
+<h1 class="font-headline font-bold tracking-tight text-lg text-[#173809] dark:text-[#c5efad] uppercase">ডিজিটাল এগ্রোনমিস্ট</h1>
+</div>
+<button class="active:scale-95 transition-transform p-2 rounded-full hover:bg-[#e9e8e6] dark:hover:bg-stone-700 transition-colors">
+<span class="material-symbols-outlined text-[#173809] dark:text-[#c5efad]">account_circle</span>
+</button>
+</header>
+<main class="max-w-4xl mx-auto px-6 pt-10 space-y-12">
+<!-- Hero Section -->
+<section class="space-y-6">
+<div class="inline-block bg-tertiary-fixed px-4 py-1 rounded-full flex items-center gap-2">
+<span class="w-2 h-2 bg-primary rounded-full animate-pulse"></span>
+<span class="text-[11px] font-bold uppercase tracking-wider text-on-tertiary-fixed font-label">পরিমাপ বিজ্ঞান</span>
+</div>
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tight text-primary leading-tight">সঠিক ওজন অনুমানের <br/>পদ্ধতিসমূহ</h2>
+<p class="text-on-surface-variant text-lg max-w-2xl leading-relaxed">
+                আমাদের ডিজিটাল এগ্রোনমিস্ট শেফার (Schaeffer) সূত্র ব্যবহার করে, যা ওজন মাপার যন্ত্র ছাড়াই গবাদি পশুর ওজন অনুমানের জন্য বিশ্বব্যাপী স্বীকৃত একটি মানদণ্ড।
+            </p>
+</section>
+<!-- The Formula Card -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<div class="md:col-span-12 bg-surface-container-low rounded-[2rem] p-8 md:p-12 relative overflow-hidden border border-white/20">
+<div class="relative z-10 flex flex-col items-center text-center">
+<span class="text-label-md uppercase tracking-[0.2em] font-semibold text-primary/60 mb-4">আদর্শ সূত্র</span>
+<div class="bg-surface-container-lowest/60 backdrop-blur-md px-8 py-10 rounded-3xl shadow-sm border border-outline-variant/20 inline-block">
+<p class="font-headline text-2xl md:text-3xl font-bold text-primary italic">
+                            ওজন (কেজি) = <span class="bg-primary-container text-white px-3 py-1 rounded-lg not-italic inline-block mx-1 text-xl">দৈর্ঘ্য × বেড়²</span> ÷ ৬৬০
+                        </p>
+</div>
+<div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-8 text-left w-full max-w-xl">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary bg-primary-fixed p-3 rounded-2xl h-fit">straighten</span>
+<div>
+<h4 class="font-bold text-primary">দৈর্ঘ্য (L)</h4>
+<p class="text-sm text-on-surface-variant">কাঁধের অগ্রভাগ থেকে পেছনের হাড় (pin bone) পর্যন্ত ইঞ্চিতে মাপ।</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary bg-primary-fixed p-3 rounded-2xl h-fit">restart_alt</span>
+<div>
+<h4 class="font-bold text-primary">বেড় (G)</h4>
+<p class="text-sm text-on-surface-variant">বুকের চারদিকের পরিধি ইঞ্চিতে, ঠিক সামনের পায়ের পেছনে।</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Abstract Texture Background -->
+<div class="absolute -bottom-20 -right-20 w-80 h-80 bg-primary-fixed/20 blur-[100px] rounded-full"></div>
+</div>
+</section>
+<!-- Visual Guide -->
+<section class="space-y-8">
+<h3 class="font-headline text-2xl font-bold text-primary">সঠিক পরিমাপ পদ্ধতি</h3>
+<div class="grid grid-cols-1 md:grid-cols-5 gap-8 items-start">
+<div class="md:col-span-3 space-y-6">
+<div class="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-[0_8px_32px_rgba(26,28,27,0.04)] aspect-[16/10]">
+<img class="w-full h-full object-cover" data-alt="পশুর পরিমাপ পদ্ধতি নির্দেশক ছবি" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkpM06yywz4PiwkwyHdn8XwpAFOWBwS9nPJsb2lSCDt83ClG-yj4WdlPP6RGX8OIL2D63vbrE0z77fPRoTKfwbRtqcKunGxxt4RNR8PVL63i8kmqPaQk-M0h_BDg5A4F8wUQDtvLdOlHc-Rhrk6TK6oyYkZaxAaUQ6P8Ax-yjnKGX7BjdEiFmyL9a0yl4dit4cDSd8fX9n5LPBUBXcD-7-Rxy3abllzDYtBZhVMAS7UYZU6qLwalY390H96IF8_NsrIhtoJzhJPdM"/>
+</div>
+</div>
+<div class="md:col-span-2 space-y-4">
+<div class="p-6 bg-surface-container-high rounded-[2rem] border-l-4 border-primary">
+<h4 class="font-bold text-primary text-lg mb-2">১. হার্ট গার্থ (বুকের বেড়)</h4>
+<p class="text-sm leading-relaxed text-on-surface-variant">ফিতাটি ঠিক সামনের পায়ের পেছনে এবং কুঁজের ওপর দিয়ে পেঁচিয়ে ধরুন। নিশ্চিত করুন ফিতাটি টানটান আছে কিন্তু চামড়া চেপে বসেনি। পশুটিকে সোজা হয়ে দাঁড়িয়ে থাকতে হবে।</p>
+</div>
+<div class="p-6 bg-surface-container-high rounded-[2rem]">
+<h4 class="font-bold text-primary text-lg mb-2">২. শরীরের দৈর্ঘ্য</h4>
+<p class="text-sm leading-relaxed text-on-surface-variant">কাঁধের হাড় থেকে পেছনের হাড় (pin bone) পর্যন্ত পরিমাপ করুন। সঠিক ফলাফলের জন্য ফিতাটি মাটির সমান্তরালে রাখুন।</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Disclaimer -->
+<section class="bg-secondary-container rounded-[2rem] p-8 md:p-10 flex flex-col md:flex-row gap-6 items-start">
+<div class="bg-on-secondary-container text-secondary-container p-4 rounded-2xl">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<div class="space-y-3">
+<h4 class="font-headline text-xl font-bold text-on-secondary-container uppercase tracking-tight">গুরুত্বপূর্ণ সতর্কবার্তা</h4>
+<p class="text-on-secondary-fixed-variant leading-relaxed font-medium">
+                    সতর্কতা: এই গণনা শরীরের পরিমাপের ওপর ভিত্তি করে একটি আনুমানিক ওজন প্রদান করে। পশুর জাত, শরীরের গঠন এবং স্বাস্থ্যের তারতম্যের কারণে ওজনে সামান্য পার্থক্য হতে পারে। চিকিৎসাগত বা আইনি ওজনের জন্য সর্বদা অনুমোদিত বাণিজ্যিক স্কেল ব্যবহার করুন।
+                </p>
+</div>
+</section>
+<!-- Resources Section -->
+<section class="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-12">
+<div class="bg-surface-container-low p-6 rounded-3xl flex items-center justify-between hover:bg-surface-container-high transition-colors cursor-pointer group">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">picture_as_pdf</span>
+<span class="font-bold text-primary">নির্দেশিকা PDF ডাউনলোড করুন</span>
+</div>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-3xl flex items-center justify-between hover:bg-surface-container-high transition-colors cursor-pointer group">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">video_library</span>
+<span class="font-bold text-primary">ভিডিও টিউটোরিয়াল দেখুন</span>
+</div>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-[#faf9f7]/80 dark:bg-stone-900/80 backdrop-blur-xl shadow-[0_-8px_32px_rgba(26,28,27,0.06)] rounded-t-[2rem]">
+<a class="flex flex-col items-center justify-center text-[#444746] dark:text-stone-400 px-6 py-2 hover:text-[#173809] dark:hover:text-[#c5efad] active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined mb-1">calculate</span>
+<span class="font-body text-[11px] font-medium uppercase tracking-wider">ক্যালকুলেটর</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#444746] dark:text-stone-400 px-6 py-2 hover:text-[#173809] dark:hover:text-[#c5efad] active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined mb-1">analytics</span>
+<span class="font-body text-[11px] font-medium uppercase tracking-wider">সংরক্ষিত</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#c5efad] dark:bg-[#2d4f1e] text-[#173809] dark:text-[#c5efad] rounded-full px-6 py-2 active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">info</span>
+<span class="font-body text-[11px] font-bold uppercase tracking-wider">তথ্য</span>
+</a>
+</nav>
+</body></html>

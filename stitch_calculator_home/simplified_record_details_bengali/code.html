@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html class="light" lang="bn"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ডিজিটাল কৃষিবিদ - প্রাণীর রেকর্ড</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Public+Sans:wght@300;400;500;600&amp;family=Hind+Siliguri:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed": "#052100",
+              "surface-container-highest": "#e3e2e0",
+              "primary-container": "#2d4f1e",
+              "on-primary-fixed-variant": "#2d4f1e",
+              "on-primary": "#ffffff",
+              "on-primary-container": "#98c083",
+              "tertiary-fixed": "#c6eeb1",
+              "inverse-primary": "#a9d293",
+              "inverse-surface": "#2f3130",
+              "on-tertiary-fixed-variant": "#2e4f21",
+              "surface-dim": "#dadad8",
+              "secondary-fixed-dim": "#e7beae",
+              "on-secondary-container": "#7a594d",
+              "surface-bright": "#faf9f7",
+              "surface-tint": "#446733",
+              "on-secondary": "#ffffff",
+              "background": "#faf9f7",
+              "outline-variant": "#c3c8bb",
+              "outline": "#73796d",
+              "primary-fixed-dim": "#a9d293",
+              "primary-fixed": "#c5efad",
+              "on-error-container": "#93000a",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#abd196",
+              "secondary-fixed": "#ffdbce",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-container": "#9ac087",
+              "on-primary-fixed": "#062100",
+              "secondary": "#77574b",
+              "surface": "#faf9f7",
+              "on-surface-variant": "#43493e",
+              "inverse-on-surface": "#f1f1ef",
+              "surface-container-high": "#e9e8e6",
+              "surface-variant": "#e3e2e0",
+              "on-secondary-fixed": "#2c160c",
+              "on-background": "#1a1c1b",
+              "primary": "#173809",
+              "secondary-container": "#ffd4c4",
+              "tertiary": "#18380d",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#5d4034",
+              "surface-container": "#efeeec",
+              "tertiary-container": "#2e4f21",
+              "on-error": "#ffffff",
+              "on-surface": "#1a1c1b",
+              "error-container": "#ffdad6",
+              "surface-container-low": "#f4f3f1"
+            },
+            fontFamily: {
+              "headline": ["Manrope", "Hind Siliguri"],
+              "body": ["Public Sans", "Hind Siliguri"],
+              "label": ["Public Sans", "Hind Siliguri"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Hind Siliguri', 'Public Sans', sans-serif; }
+        h1, h2, h3, .headline { font-family: 'Hind Siliguri', 'Manrope', sans-serif; }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#faf9f7]/80 backdrop-blur-xl shadow-[0_8px_32px_rgba(26,28,27,0.06)] flex items-center justify-between w-full px-6 py-4">
+<div class="flex items-center gap-4">
+<button class="text-[#173809] hover:bg-[#e9e8e6] transition-colors p-2 rounded-full active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-['Hind_Siliguri'] font-bold tracking-tight text-[#173809] text-xl">ডিজিটাল কৃষিবিদ</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="text-[#173809] hover:bg-[#e9e8e6] transition-colors p-2 rounded-full active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</button>
+<button class="text-[#173809] hover:bg-[#e9e8e6] transition-colors p-2 rounded-full active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+<button class="text-[#173809] hover:bg-[#e9e8e6] transition-colors p-2 rounded-full active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-24 px-6 max-w-2xl mx-auto space-y-8">
+<!-- Simplified Animal Identity -->
+<section class="bg-surface-container-lowest rounded-3xl p-6 shadow-sm border border-surface-container-high">
+<div class="flex flex-col items-center text-center">
+<div class="w-40 h-40 rounded-2xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="Close-up portrait of a prime Hereford bull" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUYAZL5RYdVf0l26J_rfGEmD5ANOIx8D2D0iwBiGP8iDfNc1rZjdWmOObJ7akiZK3R6JCwpVedE82gZGWPgiJ7eFNZ7-BT65Vr3oOyjCLqIfEZNf2RhQbCNsoLwj4_WXBU_LjFKfaqAqrjx_hxtWWgl7ZunW9O6UAW2qYFpwUdKBdEKoGJP6HU2XRcKBTtPdFf7Jx_jo9slFPDFRtGfn7X999WRZYfPZER4aVsZRtco2xR5O96rCQbCJ88W2aiyJHzLjQoB0YCEIM"/>
+</div>
+<div class="flex flex-wrap justify-center gap-2 mb-3">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">সক্রিয়</span>
+<span class="bg-surface-container-high text-on-surface-variant px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">বোভাইন #৪৪০২</span>
+</div>
+<h2 class="text-3xl font-extrabold text-primary mb-1">অ্যাঙ্গাস প্রাইম X2</h2>
+<p class="text-on-surface-variant text-sm flex items-center gap-1.5 opacity-80">
+<span class="material-symbols-outlined text-xs" data-icon="calendar_today">calendar_today</span>
+                    রেকর্ড: ২৪ অক্টোবর, ২০২৩
+                </p>
+</div>
+<!-- Simplified Weight Display -->
+<div class="mt-8 pt-6 border-t border-surface-container-high flex items-center justify-between">
+<div>
+<p class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-1">হিসাবকৃত ওজন</p>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-extrabold text-primary">৬৪২</span>
+<span class="text-sm font-bold text-on-surface-variant">কেজি</span>
+</div>
+</div>
+<div class="bg-primary-container/20 text-primary px-3 py-1.5 rounded-lg text-[11px] font-bold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-xs" data-icon="trending_up">trending_up</span>
+                    +১২ কেজি
+                </div>
+</div>
+</section>
+<!-- Compact Health & Development Grid -->
+<section class="space-y-4">
+<h3 class="text-lg font-bold tracking-tight text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-base" data-icon="clinical_notes">clinical_notes</span>
+                স্বাস্থ্য ও বিকাশ
+            </h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+<div class="bg-surface-container-low p-4 rounded-2xl border border-surface-container">
+<p class="text-[10px] font-bold uppercase tracking-wider text-on-surface-variant mb-1 opacity-70">বয়স গ্রুপ</p>
+<p class="text-lg font-bold text-primary">২৮ মাস</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-2xl border border-surface-container">
+<p class="text-[10px] font-bold uppercase tracking-wider text-on-surface-variant mb-1 opacity-70">দাঁতের সংখ্যা</p>
+<p class="text-lg font-bold text-primary">৪টি স্থায়ী</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-2xl border border-surface-container">
+<p class="text-[10px] font-bold uppercase tracking-wider text-on-surface-variant mb-1 opacity-70">জেনেটিক লাইন</p>
+<p class="text-lg font-bold text-primary">বিশুদ্ধ অ্যাঙ্গাস</p>
+</div>
+</div>
+</section>
+<!-- Simplified Seller Information -->
+<section class="bg-secondary-fixed/30 text-on-secondary-fixed rounded-3xl p-6 border border-secondary-fixed">
+<div class="flex items-center justify-between gap-4">
+<div>
+<p class="text-[10px] font-bold uppercase tracking-widest opacity-60 mb-1">বিক্রেতার নাম</p>
+<p class="text-xl font-bold">আর্থার স্টার্লিং</p>
+</div>
+<button class="bg-on-secondary-fixed text-secondary-fixed p-4 rounded-full shadow-md active:scale-95 transition-transform flex items-center gap-2 px-6">
+<span class="material-symbols-outlined text-lg" data-icon="chat">chat</span>
+<span class="font-bold text-sm">বার্তা পাঠান</span>
+</button>
+</div>
+</section>
+<!-- Simplified Actions -->
+<section class="flex flex-col sm:flex-row gap-3 pt-6 border-t border-surface-container-high">
+<button class="flex-1 px-6 py-4 bg-surface-container-low text-primary rounded-2xl font-bold flex items-center justify-center gap-2 hover:bg-surface-container-high active:scale-[0.98] transition-all border border-surface-container">
+<span class="material-symbols-outlined text-lg" data-icon="archive">archive</span>
+                আর্কাইভ করুন
+            </button>
+<button class="flex-1 px-6 py-4 bg-error/5 text-error rounded-2xl font-bold flex items-center justify-center gap-2 hover:bg-error/10 active:scale-[0.98] transition-all border border-error/20">
+<span class="material-symbols-outlined text-lg" data-icon="delete">delete</span>
+                মুছে ফেলুন
+            </button>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-[#faf9f7]/80 backdrop-blur-xl shadow-[0_-8px_32px_rgba(26,28,27,0.06)] rounded-t-[2rem]">
+<div class="flex flex-col items-center justify-center text-[#444746] px-6 py-2">
+<span class="material-symbols-outlined mb-1" data-icon="calculate">calculate</span>
+<span class="font-['Hind_Siliguri'] text-[11px] font-medium uppercase tracking-wider">ক্যালকুলেটর</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-[#c5efad] text-[#173809] rounded-full px-6 py-2">
+<span class="material-symbols-outlined mb-1" data-icon="analytics" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-['Hind_Siliguri'] text-[11px] font-medium uppercase tracking-wider">সংরক্ষিত</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#444746] px-6 py-2">
+<span class="material-symbols-outlined mb-1" data-icon="info">info</span>
+<span class="font-['Hind_Siliguri'] text-[11px] font-medium uppercase tracking-wider">তথ্য</span>
+</div>
+</nav>
+</body></html>

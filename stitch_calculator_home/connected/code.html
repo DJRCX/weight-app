@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html lang="bn"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Public+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container": "#efeeec",
+              "inverse-primary": "#a9d293",
+              "on-primary-container": "#98c083",
+              "on-tertiary-fixed-variant": "#2e4f21",
+              "on-secondary-container": "#7a594d",
+              "tertiary": "#18380d",
+              "inverse-on-surface": "#f1f1ef",
+              "inverse-surface": "#2f3130",
+              "on-primary": "#ffffff",
+              "outline": "#73796d",
+              "on-primary-fixed-variant": "#2d4f1e",
+              "primary-container": "#2d4f1e",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#5d4034",
+              "error-container": "#ffdad6",
+              "on-tertiary-container": "#9ac087",
+              "on-background": "#1a1c1b",
+              "surface-variant": "#e3e2e0",
+              "surface": "#faf9f7",
+              "surface-tint": "#446733",
+              "outline-variant": "#c3c8bb",
+              "on-primary-fixed": "#062100",
+              "surface-bright": "#faf9f7",
+              "background": "#faf9f7",
+              "surface-container-low": "#f4f3f1",
+              "secondary-container": "#ffd4c4",
+              "on-secondary": "#ffffff",
+              "on-error-container": "#93000a",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-highest": "#e3e2e0",
+              "secondary": "#77574b",
+              "secondary-fixed": "#ffdbce",
+              "on-surface-variant": "#43493e",
+              "surface-dim": "#dadad8",
+              "on-secondary-fixed": "#2c160c",
+              "on-tertiary": "#ffffff",
+              "on-surface": "#1a1c1b",
+              "primary": "#173809",
+              "primary-fixed-dim": "#a9d293",
+              "surface-container-high": "#e9e8e6",
+              "secondary-fixed-dim": "#e7beae",
+              "primary-fixed": "#c5efad",
+              "tertiary-fixed-dim": "#abd196",
+              "on-tertiary-fixed": "#052100",
+              "tertiary-fixed": "#c6eeb1",
+              "on-error": "#ffffff",
+              "tertiary-container": "#2e4f21"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Public Sans"],
+              "label": ["Public Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-shift { transition: background-color 0.3s ease; }
+        .glass-nav { backdrop-filter: blur(20px); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-[#faf9f7] dark:bg-stone-900 fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 py-4 w-full shadow-none">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#173809] dark:text-[#c5efad] hover:bg-stone-200 dark:hover:bg-stone-800 transition-colors active:scale-95 duration-150 p-2 rounded-full" onclick="window.location.href='#SCREEN_9'">arrow_back</button>
+<h1 class="font-['Manrope'] font-bold tracking-tight text-lg text-[#173809] dark:text-[#c5efad]">
+                টেরাফর্ম ইউটিলিটি
+            </h1>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center overflow-hidden border-2 border-primary-fixed">
+<img alt="প্রোফাইল ছবি" data-alt="close-up portrait of a professional modern farmer wearing a clean linen shirt with a soft blurred farm field background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPM7n09Swr_9F0G9FRUrAc1BgrJrp7zQDojjsJOgjA9o8HAZtokw0E1uDOx0Fe1_SFD5f3gyRPoohx54vZDqIiGr7KSBegQWw0nkFiHHMrTLUfyg5jGmKmiRhGOPDfkDWgF-UBiRJlH01G9lA18H5lTLBZ9QzTTViVD28r6i_lqMsZoFN-KrzQKhZcfpODdmoYu1FbDbwo8a2gzPMAsoSh7tLVNmRppBhMF4lcGyGlzJW54osYtuY3ltAlRu3nXZuwVJtuLQYo2SM"/>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Page Header -->
+<div class="mb-10">
+<span class="font-label text-[0.75rem] font-medium uppercase tracking-wider text-secondary">তথ্য সংরক্ষণ</span>
+<h2 class="font-headline text-3xl font-bold tracking-tight mt-1">প্রাণীর তথ্য যোগ করুন</h2>
+</div>
+<!-- Bento Grid Form Layout -->
+<form class="space-y-8">
+<!-- Section 1: Core Animal Details -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="md:col-span-2 p-6 bg-surface-container-lowest rounded-xl shadow-sm">
+<label class="block font-label text-[0.75rem] font-bold uppercase tracking-wider text-on-surface-variant mb-2">প্রাণীর নাম বা আইডি</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl py-4 px-5 focus:ring-2 focus:ring-primary-fixed text-on-surface placeholder-on-surface-variant/40" placeholder="যেমন: লাল্টু বা গরু-১০২" type="text"/>
+</div>
+<div class="p-6 bg-surface-container-lowest rounded-xl shadow-sm">
+<label class="block font-label text-[0.75rem] font-bold uppercase tracking-wider text-on-surface-variant mb-2">প্রাণীর ধরন</label>
+<select class="w-full bg-surface-container-low border-none rounded-xl py-4 px-5 focus:ring-2 focus:ring-primary-fixed text-on-surface appearance-none">
+<option>গরু (Cow)</option>
+<option>মহিষ (Buffalo)</option>
+<option>ছাগল (Goat)</option>
+<option>ভেড়া (Sheep)</option>
+</select>
+</div>
+<div class="p-6 bg-surface-container-lowest rounded-xl shadow-sm">
+<label class="block font-label text-[0.75rem] font-bold uppercase tracking-wider text-on-surface-variant mb-2">বয়স (মাস)</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl py-4 px-5 focus:ring-2 focus:ring-primary-fixed text-on-surface" placeholder="১৮" type="number"/>
+</div>
+</div>
+<!-- Section 2: Physical Attributes -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="p-6 bg-surface-container-lowest rounded-xl shadow-sm">
+<label class="block font-label text-[0.75rem] font-bold uppercase tracking-wider text-on-surface-variant mb-2">দাঁতের সংখ্যা</label>
+<div class="flex gap-2">
+<input class="hidden peer/t2" id="t2" name="teeth" type="radio"/><label class="flex-1 text-center py-3 rounded-lg bg-surface-container-low peer-checked/t2:bg-primary peer-checked/t2:text-white cursor-pointer transition-all" for="t2">২</label>
+<input class="hidden peer/t4" id="t4" name="teeth" type="radio"/><label class="flex-1 text-center py-3 rounded-lg bg-surface-container-low peer-checked/t4:bg-primary peer-checked/t4:text-white cursor-pointer transition-all" for="t4">৪</label>
+<input class="hidden peer/t6" id="t6" name="teeth" type="radio"/><label class="flex-1 text-center py-3 rounded-lg bg-surface-container-low peer-checked/t6:bg-primary peer-checked/t6:text-white cursor-pointer transition-all" for="t6">৬</label>
+<input class="hidden peer/t8" id="t8" name="teeth" type="radio"/><label class="flex-1 text-center py-3 rounded-lg bg-surface-container-low peer-checked/t8:bg-primary peer-checked/t8:text-white cursor-pointer transition-all" for="t8">৮</label>
+</div>
+</div>
+<div class="p-6 bg-surface-container-lowest rounded-xl shadow-sm relative">
+<label class="block font-label text-[0.75rem] font-bold uppercase tracking-wider text-on-surface-variant mb-2">ওজন (কেজি)</label>
+<div class="flex items-center">
+<input class="w-full bg-surface-container-low border-none rounded-xl py-4 px-5 focus:ring-2 focus:ring-primary-fixed text-on-surface font-bold text-lg" type="number" value="345"/>
+<span class="absolute right-10 text-primary font-bold">কেজি</span>
+</div>
+<p class="text-[10px] mt-2 text-on-tertiary-fixed-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">calculate</span> ক্যালকুলেটর থেকে সংগৃহীত
+                    </p>
+</div>
+</div>
+<!-- Section 3: Seller Details -->
+<div class="bg-secondary-fixed/30 p-8 rounded-3xl space-y-4">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-secondary">person_pin_circle</span>
+<h3 class="font-headline font-bold text-on-secondary-fixed">বিক্রেতার তথ্য</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div>
+<label class="block font-label text-[0.75rem] font-bold uppercase tracking-wider text-on-secondary-fixed-variant mb-2">নাম</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-xl py-4 px-5 focus:ring-2 focus:ring-secondary text-on-surface" placeholder="বিক্রেতার নাম লিখুন" type="text"/>
+</div>
+<div>
+<label class="block font-label text-[0.75rem] font-bold uppercase tracking-wider text-on-secondary-fixed-variant mb-2">ফোন নম্বর</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-xl py-4 px-5 focus:ring-2 focus:ring-secondary text-on-surface" placeholder="০১XXXXXXXXX" type="tel"/>
+</div>
+</div>
+</div>
+<!-- Submit Button -->
+<div class="pt-4 pb-12">
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-white py-5 rounded-full font-headline font-bold text-lg shadow-xl hover:opacity-90 active:scale-95 transition-all flex items-center justify-center gap-3" onclick="event.preventDefault(); window.location.href='#SCREEN_8'" type="submit">
+<span class="material-symbols-outlined">save</span>
+                    রেকর্ড সংরক্ষণ করুন
+                </button>
+</div>
+</form>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-[#faf9f7]/80 dark:bg-stone-900/80 backdrop-blur-md shadow-[0_-8px_32px_rgba(26,28,27,0.06)] rounded-t-3xl border-t-0"><!-- Calculator (Inactive in this context but following SCREEN_9 style) -->
+<a class="flex flex-col items-center justify-center text-[#444746] dark:text-stone-400 px-6 py-2 hover:text-[#173809] dark:hover:text-[#c5efad] active:scale-90 transition-all duration-300 ease-out" href="#SCREEN_9">
+<span class="material-symbols-outlined">calculate</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">ক্যালকুলেটর</span>
+</a>
+<!-- Saved (Active for this screen's context) -->
+<a class="flex flex-col items-center justify-center bg-[#c5efad] dark:bg-[#2d4f1e] text-[#173809] dark:text-[#c5efad] rounded-full px-6 py-2 active:scale-90 transition-all duration-300 ease-out" href="#SCREEN_8">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="text-[11px] font-bold uppercase tracking-wider mt-1">সংরক্ষিত</span>
+</a>
+<!-- Info (Inactive) -->
+<a class="flex flex-col items-center justify-center text-[#444746] dark:text-stone-400 px-6 py-2 hover:text-[#173809] dark:hover:text-[#c5efad] active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined">info</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">তথ্য</span>
+</a></nav>
+</body></html>
